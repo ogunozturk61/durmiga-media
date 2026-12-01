@@ -1,0 +1,29 @@
+GÖREV: Part 9 devlog videosunu yap (PLAY STORE'A OYUN YAPIYORUM | BÖLÜM #9)
+
+Çalışma yeri: durmiga-media reposu. Önce `git pull` yap.
+
+1) SESİ İNDİR (link bugün 17:00'de, İstanbul saatiyle, geçersiz olur, önce bunu yap):
+curl -L -o devlog/part09_ham/part09_ses_take2.mp3 "https://elevenlabsusercontent.com/database/workspace/6b1c234cdabd4235b90278833187395b/content_generation/z5Xke8HowqdzB2EaH3yF/L75UuA343VQMneHX8XYp/content.mp3?Expires=1796133600&KeyName=assets-cdn-key-1&Signature=m9WcQkjyGJHlk1juhHI91af0Xi4="
+Ses: Mustafa Silici, eleven_v4, 28,72 sn. İndirme başarısız olursa dur ve bana söyle.
+
+2) MALZEMELER (hepsi repoda):
+- Kurgu planı (saniye saniye tablo, altyazılar, ekran yazıları): devlog/part09_ham/Part9_kurgu_plani.md → "3. Kurgu planı" bölümünü birebir uygula.
+- G2 Play Console ekranı: devlog/part09_ham/G2_play_console.png
+- G3 Google Play mağaza sayfası: devlog/part09_ham/G3_magaza_sayfasi.png
+- G1 "14 GÜN" çubuğu ve genel stil: devlog/part08.mp4 (aynı stil, çubuğu 7→14 doldur, yeşil ✓)
+- G5 oynanış: önceki devlog'lardaki en kalabalık dalga sahnesi (devlog/part08.mp4 vb.)
+- G4 (12 kalp, "0 kişi bıraktı") ve G7 (kapanış kartı: oyun ikonu + "ŞİMDİ GOOGLE PLAY'DE" + "Link açıklamada" + ABONE OL animasyonu) senin çizeceğin grafikler. İkon için G3'teki ikonu kullanabilirsin.
+- G6 SingPlayerRoblox yorumu ("keşke hile mode…"): ekran görüntüsü bulursan onu kullan; bulamazsan kullanıcı adı olmadan sade bir yorum balonu çiz.
+
+3) TEKNİK:
+- 1080×1920, 30 FPS, toplam ~30,7 sn (28,72 sn ses + 2 sn sessiz kapanış).
+- Altyazı: Poppins, TR konuşma üst satır, küçük EN çeviri alt satır (önceki part'larla aynı stil).
+- Ses seviyesi -14/-15 LUFS. Arka plan müziği önceki part'larla aynı kısık seviyede.
+- Kesmeleri sesin cümle sınırlarına oturt (planlı süreler tahmini).
+- Play Console görüntüsünde e-posta/hesap bilgisi görünürse bulanıklaştır.
+
+4) ÇIKTI:
+- devlog/part09.mp4 ve devlog/part09_kapak.jpg (kapak: "ONAYLANDI!" + oyun ikonu, önceki kapaklarla aynı stil).
+- Mevcut dosyaların üzerine yazma. Commit + push yap (main).
+- Bitince videonun süresini ve raw linkini yaz:
+  https://raw.githubusercontent.com/ogunozturk61/durmiga-media/main/devlog/part09.mp4
